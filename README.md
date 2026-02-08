@@ -1,1 +1,3 @@
-"# SnakeCLIP" 
+# SnakeCLIP
+
+eCLIP Snakemake pipeline
